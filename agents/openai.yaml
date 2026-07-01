@@ -1,0 +1,4 @@
+interface:
+  display_name: "Huawei Cloud Grow Task"
+  short_description: "Automate Huawei developer growth tasks"
+  default_prompt: "Use $huawei-cloud-grow-task to complete available Huawei Cloud Developer Grow tasks."
