@@ -1,6 +1,6 @@
 ---
 name: huawei-cloud-grow-task
-description: Complete Huawei Cloud Developer Growth Center tasks at https://developer.huaweicloud.com/grow using a logged-in browser session. Use when the user asks Codex to autonomously complete, inspect, claim, verify, or report Huawei Cloud developer growth tasks, points tasks, learning tasks, CodeArts tasks, certification tasks, or activity tasks on the Huawei Cloud developer grow portal.
+description: Complete Huawei Cloud Developer Growth Center tasks at https://developer.huaweicloud.com/grow using a logged-in browser session. Use when the user asks Codex / CodeArts to autonomously complete, inspect, claim, verify, or report Huawei Cloud developer growth tasks, points tasks, learning tasks, CodeArts tasks, certification tasks, or activity tasks on the Huawei Cloud developer grow portal.
 ---
 
 # Huawei Cloud Grow Task

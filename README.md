@@ -2,7 +2,7 @@
 
 [中文说明](README-zh.md)
 
-A Codex skill for working through Huawei Cloud Developer Growth Center tasks at <https://developer.huaweicloud.com/grow> with a real logged-in browser session.
+A Codex / CodeArts skill for working through Huawei Cloud Developer Growth Center tasks at <https://developer.huaweicloud.com/grow> with a real logged-in browser session.
 
 The skill helps an agent inspect available growth tasks, complete safe and legitimate actions, verify task status, and report completed, pending, skipped, and user-confirmation-required items.
 
@@ -24,7 +24,13 @@ If a task requires login, MFA, CAPTCHA, personal data, employer/job information,
 
 ## Installation
 
-Clone this repository into your Codex skills directory:
+Install via npx:
+
+```bash
+npx skills add hu-qi/huawei-cloud-grow-task
+```
+
+Or clone this repository into your Codex / CodeArts skills directory:
 
 ```bash
 git clone https://github.com/hu-qi/huawei-cloud-grow-task.git ~/.codex/skills/huawei-cloud-grow-task

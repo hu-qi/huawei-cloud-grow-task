@@ -2,7 +2,7 @@
 
 [English README](README.md)
 
-这是一个用于华为云开发者成长中心的 Codex skill，目标页面是 <https://developer.huaweicloud.com/grow>。
+这是一个用于华为云开发者成长中心的 Codex / CodeArts skill，目标页面是 <https://developer.huaweicloud.com/grow>。
 
 它会通过真实浏览器和用户已有登录态，帮助智能体查看成长任务、完成安全合规的任务动作、验证任务状态，并汇总已完成、待同步、跳过和需要用户确认的事项。
 
@@ -24,7 +24,13 @@
 
 ## 安装
 
-克隆到 Codex skills 目录：
+通过 npx 安装：
+
+```bash
+npx skills add hu-qi/huawei-cloud-grow-task
+```
+
+或克隆到 Codex / CodeArts skills 目录：
 
 ```bash
 git clone https://github.com/hu-qi/huawei-cloud-grow-task.git ~/.codex/skills/huawei-cloud-grow-task
